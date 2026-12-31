@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guusibb658bsb.github.io/kuksi-studio/sitemap.xml

@@ -1,0 +1,1 @@
+import{A as e,O as t,c as n,f as r,g as i,u as a}from"./icons-Blbc15YI.js";var o=[{id:`discovery`,number:`01`,icon:a},{id:`planning`,number:`02`,icon:e},{id:`design`,number:`03`,icon:i},{id:`development`,number:`04`,icon:t},{id:`testing`,number:`05`,icon:n},{id:`launch`,number:`06`,icon:r}];export{o as t};

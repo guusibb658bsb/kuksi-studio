@@ -1,0 +1,75 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--text);
+  line-height: 1;
+  flex: none;
+}
+
+.logo__mark {
+  width: 2.35rem;
+  height: 2.35rem;
+  flex: none;
+  color: var(--text);
+  transition: transform 0.45s var(--ease);
+}
+
+.logo:hover .logo__mark {
+  transform: rotate(-6deg);
+}
+
+.logo__type {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.logo__word {
+  font-family: var(--font-display);
+  font-size: 1.42rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 0.9;
+}
+
+.logo__sub {
+  font-family: var(--font-sans);
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.36em;
+  line-height: 1;
+  color: var(--gold);
+}
+
+.logo--light .logo {
+  color: var(--text);
+}
+
+.logo--lg .logo__mark {
+  width: 3rem;
+  height: 3rem;
+}
+
+.logo--lg .logo__word {
+  font-size: 1.85rem;
+}
+
+.logo--lg .logo__sub {
+  font-size: 0.62rem;
+}
+
+.logo--dark {
+  color: #11151b;
+}
+
+@media (max-width: 380px) {
+  .logo__word {
+    font-size: 1.25rem;
+  }
+
+  .logo__mark {
+    width: 2.1rem;
+    height: 2.1rem;
+  }
+}

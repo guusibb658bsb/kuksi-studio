@@ -1,0 +1,43 @@
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.22rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(17, 21, 27, 0.55);
+}
+
+.lang-switcher__btn {
+  position: relative;
+  min-width: 2.45rem;
+  min-height: 2rem;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  color: var(--muted-2);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+
+.lang-switcher__btn:hover {
+  color: var(--text);
+}
+
+.lang-switcher__btn.is-active {
+  color: #121419;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  box-shadow: 0 4px 14px rgba(217, 180, 107, 0.22);
+}
+
+.lang-switcher--block {
+  display: flex;
+  width: 100%;
+}
+
+.lang-switcher--block .lang-switcher__btn {
+  flex: 1;
+  min-height: 2.6rem;
+}

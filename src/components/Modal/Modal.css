@@ -1,0 +1,98 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(0.75rem, 3vw, 2.25rem);
+}
+
+.modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 6, 9, 0.8);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.modal__panel {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-height: calc(100dvh - clamp(1.5rem, 6vw, 4.5rem));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(1.6rem, 4vw, 3rem);
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(217, 180, 107, 0.09), transparent 55%),
+    var(--bg-2);
+  border: 1px solid var(--line-strong);
+  border-radius: clamp(20px, 3vw, 30px);
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.6);
+  outline: none;
+}
+
+.modal__panel--md {
+  max-width: 560px;
+}
+
+.modal__panel--lg {
+  max-width: 860px;
+}
+
+.modal__panel--full {
+  max-width: 1120px;
+  padding: clamp(0.9rem, 2vw, 1.4rem);
+  background: #0a0c10;
+}
+
+.modal__close {
+  position: absolute;
+  top: clamp(0.8rem, 2vw, 1.25rem);
+  right: clamp(0.8rem, 2vw, 1.25rem);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.65rem;
+  height: 2.65rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: rgba(23, 27, 34, 0.9);
+  color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.3s var(--ease);
+}
+
+.modal__close:hover {
+  color: var(--gold-light);
+  border-color: var(--gold-line);
+  transform: rotate(90deg);
+}
+
+.modal__title {
+  padding-right: 3.2rem;
+  margin-bottom: 0.85rem;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  line-height: 1.04;
+}
+
+.modal__body {
+  min-width: 0;
+}
+
+.modal__panel--full .modal__close {
+  background: rgba(11, 13, 16, 0.78);
+}
+
+@media (max-width: 640px) {
+  .modal {
+    align-items: flex-end;
+    padding: 0.6rem;
+  }
+
+  .modal__panel {
+    max-height: calc(100dvh - 1.2rem);
+    border-radius: 24px;
+  }
+}

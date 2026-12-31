@@ -1,0 +1,102 @@
+.cta-band {
+  padding-block: 0 var(--section);
+}
+
+.cta-band__panel {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.4rem, 6vw, 5.25rem) clamp(1.25rem, 5vw, 4.5rem);
+  border: 1px solid var(--gold-line);
+  border-radius: clamp(24px, 3.5vw, 36px);
+  background:
+    radial-gradient(80% 110% at 50% 0%, rgba(217, 180, 107, 0.17), transparent 58%),
+    linear-gradient(160deg, #1a1f28 0%, #11151b 55%, #0d1015 100%);
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.cta-band__ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-band__ring--one {
+  top: -12rem;
+  right: -8rem;
+  width: 24rem;
+  aspect-ratio: 1;
+  border: 1px solid rgba(217, 180, 107, 0.22);
+}
+
+.cta-band__ring--two {
+  bottom: -15rem;
+  left: -9rem;
+  width: 26rem;
+  aspect-ratio: 1;
+  border: 1px dashed rgba(245, 243, 238, 0.12);
+  animation: spinSlow 80s linear infinite;
+}
+
+.cta-band__glow {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  width: 60%;
+  height: 70%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 180, 107, 0.14), transparent 68%);
+  filter: blur(30px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.cta-band__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 840px;
+  margin-inline: auto;
+}
+
+.cta-band__content .eyebrow::after {
+  content: '';
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.8;
+}
+
+.cta-band__title {
+  margin-bottom: 1.2rem;
+  font-size: clamp(2.5rem, 5.6vw, 5.2rem);
+  line-height: 0.98;
+}
+
+.cta-band__text {
+  max-width: 54ch;
+  margin-bottom: 2rem;
+  color: var(--muted);
+  font-size: clamp(0.98rem, 1.2vw, 1.08rem);
+  line-height: 1.75;
+}
+
+.cta-band__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .cta-band__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .cta-band__actions .btn {
+    width: 100%;
+  }
+}

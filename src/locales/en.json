@@ -1,0 +1,1041 @@
+{
+  "meta": {
+    "home": {
+      "title": "KUKSI STUDIO — Web Developer & Designer | Websites & Digital Products",
+      "description": "KUKSI STUDIO is an independent web developer and designer. I build websites, interfaces and digital products for business and education. Turning Ideas Into Digital Reality."
+    },
+    "about": {
+      "title": "About Me — KUKSI STUDIO",
+      "description": "KUKSI STUDIO is an independent web developer and designer. My approach to design, development and building digital products."
+    },
+    "portfolio": {
+      "title": "Portfolio — KUKSI STUDIO",
+      "description": "Selected work by KUKSI STUDIO: a school website with an electronic journal for Gymnasium #10, a premium website for SHAFRAN cafe and a website for the IRBIS entertainment complex."
+    },
+    "projectGymnasium": {
+      "title": "Gymnasium #10 — School Website & Electronic Journal | KUKSI STUDIO",
+      "description": "KUKSI STUDIO case study: the Gymnasium #10 website with an electronic journal, grades, schedule and mobile version."
+    },
+    "projectShafran": {
+      "title": "SHAFRAN — Asian & Eastern Cuisine Cafe Website | KUKSI STUDIO",
+      "description": "KUKSI STUDIO case study: a premium website for SHAFRAN cafe with a menu, dish gallery, branches and WhatsApp booking."
+    },
+    "services": {
+      "title": "Services — KUKSI STUDIO",
+      "description": "Website and landing page development, UI/UX design, business websites, redesign, responsive development, digital solutions and website maintenance."
+    },
+    "process": {
+      "title": "Development Process — KUKSI STUDIO",
+      "description": "How KUKSI STUDIO builds digital products: discovery, planning, UI/UX design, development, testing and launch."
+    },
+    "contact": {
+      "title": "Contact & Project Request — KUKSI STUDIO",
+      "description": "Contact KUKSI STUDIO: Telegram @kuksihub, email delfinvitamin@gmail.com. Request a website or digital product."
+    },
+    "notFound": {
+      "title": "Page Not Found — KUKSI STUDIO",
+      "description": "This page does not exist. Return to the KUKSI STUDIO home page or view the portfolio."
+    },
+    "blog": {
+      "title": "Blog — KUKSI STUDIO",
+      "description": "Useful articles about websites, design and digital products for business and education in Kazakhstan."
+    },
+    "projectIrbis": {
+      "title": "IRBIS — Ice Rink & Tropikana Summer Venue Website | KUKSI STUDIO",
+      "description": "KUKSI STUDIO case study: a website for the IRBIS entertainment complex with prices, schedule, gallery, news and a request form for the administration."
+    }
+  },
+  "common": {
+    "brand": "KUKSI STUDIO",
+    "tagline": "Turning Ideas Into Digital Reality.",
+    "founder": "Author",
+    "founderName": "KUKSI STUDIO",
+    "location": "Kazakhstan",
+    "loading": "Loading",
+    "language": "Language",
+    "errorTitle": "Something went wrong",
+    "errorText": "The page did not load. Refresh it or return to the home page.",
+    "reload": "Refresh page",
+    "skipToContent": "Skip to content",
+    "opensInNewTab": "Opens in a new tab",
+    "channels": {
+      "telegram": "Telegram",
+      "email": "Email"
+    },
+    "buttons": {
+      "exploreProjects": "Explore Projects",
+      "startProject": "Start a Project",
+      "discussService": "Discuss This Service",
+      "viewProject": "View case study",
+      "viewAllProjects": "All projects",
+      "allServices": "All services",
+      "allQuestions": "All questions",
+      "aboutStudio": "About me",
+      "ourProcess": "How I work",
+      "backToPortfolio": "Back to portfolio",
+      "nextProject": "Next project",
+      "openTelegram": "Open Telegram",
+      "sendEmail": "Send Email",
+      "copyTelegram": "Copy Telegram",
+      "copyEmail": "Copy Email",
+      "copy": "Copy",
+      "copied": "Copied",
+      "close": "Close",
+      "backHome": "Back to home",
+      "writeTelegram": "Message on Telegram",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "backToTop": "Back to top",
+      "sendRequest": "Send request",
+      "sending": "Sending…",
+      "openGallery": "Open image",
+      "learnMore": "More about this service"
+    },
+    "themeToggle": "Toggle theme"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "process": "Process",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "header": {
+    "cta": "Start a project",
+    "quickTitle": "Shall I discuss your project?",
+    "quickText": "Choose a channel that suits you. You will reach the studio directly.",
+    "menuTitle": "Navigation",
+    "menuContact": "Contact directly"
+  },
+  "footer": {
+    "blurb": "KUKSI STUDIO is an independent web developer and designer. I build websites, interfaces and digital products for business and education.",
+    "studio": "Sections",
+    "services": "Services",
+    "work": "Work",
+    "contacts": "Contacts",
+    "rights": "All rights reserved.",
+    "made": "Design and development — KUKSI STUDIO",
+    "backToTop": "Back to top"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Independent Web Developer & Designer.",
+      "title": "I Build *Digital* Experiences.",
+      "description": "I turn ideas into modern digital products. I design and develop websites, interfaces and solutions for business.",
+      "primary": "Explore Projects",
+      "secondary": "Start a Project",
+      "status": "Open for new projects",
+      "visualTop": "KUKSI / STUDIO",
+      "visualBottom": "Kazakhstan",
+      "visualLabel": "Web developer & designer",
+      "chip1": "UI/UX",
+      "chip2": "Web",
+      "chip3": "Products"
+    },
+    "ticker": [
+      "Web Development",
+      "UI/UX Design",
+      "Digital Products",
+      "Business Websites",
+      "Landing Pages",
+      "Responsive Design",
+      "Website Redesign",
+      "Digital Solutions"
+    ],
+    "intro": {
+      "eyebrow": "Who I am",
+      "title": "Digital products with a *clear purpose*.",
+      "lead": "KUKSI STUDIO is an independent web developer and designer. I bring design, logic and development together so an idea becomes a useful, modern product.",
+      "text": "I work with businesses and educational organisations: I create websites, landing pages, interfaces and digital solutions that explain who you are and help with everyday tasks.",
+      "link": "More about me",
+      "cardTitle": "KUKSI STUDIO at a glance",
+      "cardRows": [
+        {
+          "label": "Author",
+          "value": "KUKSI STUDIO"
+        },
+        {
+          "label": "Location",
+          "value": "Kazakhstan"
+        },
+        {
+          "label": "Focus",
+          "value": "Web, UI/UX, digital products"
+        },
+        {
+          "label": "Website languages",
+          "value": "RU · KZ · EN"
+        }
+      ]
+    },
+    "stats": {
+      "eyebrow": "Facts in numbers",
+      "title": "Facts instead of *loud promises*.",
+      "items": [
+        {
+          "value": "03",
+          "label": "Featured projects",
+          "note": "Gymnasium #10, SHAFRAN and IRBIS"
+        },
+        {
+          "value": "08",
+          "label": "Service areas",
+          "note": "From landing pages to digital solutions"
+        },
+        {
+          "value": "03",
+          "label": "Interface languages",
+          "note": "Russian, Kazakh, English"
+        },
+        {
+          "value": "01",
+          "label": "Author",
+          "note": "KUKSI STUDIO"
+        }
+      ]
+    },
+    "advantages": {
+      "eyebrow": "Why KUKSI",
+      "title": "A thoughtful approach to *every detail*.",
+      "items": [
+        {
+          "title": "Focus on what matters",
+          "text": "I start with the task and the audience, then choose the form and technology. Every decision must serve the goal."
+        },
+        {
+          "title": "Design and code in one pair of hands",
+          "text": "I shape the visual language, structure and build myself. That keeps the original idea intact on the way to a finished website."
+        },
+        {
+          "title": "A clear process",
+          "text": "The client knows the current stage, what is ready and what comes next. No unnecessary jargon and no surprises."
+        },
+        {
+          "title": "Responsibility for the result",
+          "text": "I test the website on desktop and mobile, and pay attention to speed, accessibility and the accuracy of details."
+        }
+      ]
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Projects that *speak for themselves*.",
+      "description": "Three featured case studies: a school website with an electronic journal, a premium cafe website, and a website for a seasonal entertainment complex.",
+      "link": "View the full portfolio"
+    },
+    "services": {
+      "eyebrow": "What I do",
+      "title": "From the first idea to a *working product*.",
+      "description": "Eight service areas covering the path from a landing page or business website to a complete interface and a custom digital tool.",
+      "link": "Explore all services"
+    },
+    "process": {
+      "eyebrow": "How I work",
+      "title": "A clear process. *No guesswork*.",
+      "description": "Every project moves through six stages. You see the result at each step and know what comes next.",
+      "link": "See the full process"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Answers to the questions I *hear most often*.",
+      "link": "All questions and answers"
+    },
+    "contact": {
+      "eyebrow": "Start a project",
+      "title": "Have an idea? *Let's build it*.",
+      "description": "Tell me about the task, timing and wishes. I will reply and suggest the next step.",
+      "primary": "Start a Project",
+      "telegram": "Message on Telegram"
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "A guide to *your budget*.",
+      "description": "Average website prices in Kazakhstan in 2026. The exact cost depends on the task.",
+      "note": "Prices are approximate, in tenge. I name the exact cost after I discuss the task.",
+      "cta": "Discuss pricing",
+      "popular": "Most chosen",
+      "plans": [
+        {
+          "name": "Landing page",
+          "price": "from 100 000 ₸",
+          "term": "1 page · 1–2 weeks",
+          "features": [
+            "One-page website with a clear scenario",
+            "Design tailored to your brand",
+            "Responsive for phones",
+            "Request form and one-click contact"
+          ]
+        },
+        {
+          "name": "Business website",
+          "price": "from 250 000 ₸",
+          "term": "Several pages · 2–4 weeks",
+          "features": [
+            "Page structure and copy",
+            "Custom design",
+            "Services or projects catalogue",
+            "Basic search settings"
+          ]
+        },
+        {
+          "name": "Digital solution",
+          "price": "from 500 000 ₸",
+          "term": "Custom project",
+          "features": [
+            "Electronic journal, catalogue or dashboard",
+            "Considered user flows",
+            "Data and feature integrations",
+            "Support after launch"
+          ]
+        }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About me",
+      "title": "Independent by nature. *Focused* on the work.",
+      "description": "KUKSI STUDIO is design and development without extra layers. I build digital products where form serves content and technology remains a reliable foundation."
+    },
+    "story": {
+      "eyebrow": "Who I am",
+      "title": "A practice built around *clarity* and care.",
+      "paragraphs": [
+        "KUKSI STUDIO is me. I live in Kazakhstan and work with businesses and educational organisations: I design websites, interfaces and digital products.",
+        "I work alone, so I stay focused on the task and keep quality intact between idea and delivery. I do not take on a project just to \"make a page\": first I need to understand the value it should bring."
+      ],
+      "quote": "A good website is not a collection of effects. It is a clear answer to the question of the person who opened it.",
+      "quoteAuthor": "Author of KUKSI STUDIO"
+    },
+    "focus": {
+      "eyebrow": "What I do",
+      "title": "Websites, interfaces and *digital products*.",
+      "description": "My service areas are connected: understanding the task, a thoughtful interface and careful development work as one system.",
+      "items": [
+        {
+          "title": "Web Development",
+          "text": "I plan and build websites: from structure and layout to connecting the functions you need."
+        },
+        {
+          "title": "UI/UX Design",
+          "text": "I design flows, navigation and visual language so the interface is a pleasure to use."
+        },
+        {
+          "title": "Digital Products",
+          "text": "I create electronic journals, catalogues, dashboards and other digital tools."
+        },
+        {
+          "title": "Business Websites",
+          "text": "I build company websites, landing pages and promo pages that explain the value of a business clearly."
+        }
+      ]
+    },
+    "tasks": {
+      "eyebrow": "What I solve",
+      "title": "Business goals first. *Tools* second.",
+      "items": [
+        {
+          "title": "Explain who you are",
+          "text": "I structure services, advantages and contacts so a visitor quickly understands where they are and what you offer."
+        },
+        {
+          "title": "Make routine easier",
+          "text": "I move repetitive processes into convenient digital flows, such as an electronic journal or a catalogue."
+        },
+        {
+          "title": "Improve an existing website",
+          "text": "I find weak points in structure, design and mobile experience, then update the product without losing its meaning."
+        },
+        {
+          "title": "Launch a new product",
+          "text": "I help you go from an idea and prototype to launch and the first round of refinements."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "My approach",
+      "title": "Simple for the user. *Solid* under the hood.",
+      "items": [
+        {
+          "title": "Ask \"why\" first",
+          "text": "Every interface detail needs a reason: to help find information, complete an action or create the right impression."
+        },
+        {
+          "title": "Clear without instructions",
+          "text": "Navigation, copy and forms should make sense right away. I remove the unnecessary and keep what matters."
+        },
+        {
+          "title": "A reliable foundation",
+          "text": "Clean structure, responsive layouts, fast loading and predictable behaviour on different devices."
+        },
+        {
+          "title": "Honesty at work",
+          "text": "I discuss stages, scope and the impact of changes openly. I do not promise what cannot be verified."
+        }
+      ]
+    },
+    "design": {
+      "eyebrow": "Why design matters",
+      "title": "Design is how a product *earns trust*.",
+      "paragraphs": [
+        "Design is the first thing a person notices, and it shapes their attitude to the product. Careful typography, clear hierarchy and a calm rhythm help them focus on the offer.",
+        "I do not add decoration for its own sake. Colour, motion and grid serve meaning: they guide attention, highlight what matters and create a sense of quality."
+      ],
+      "points": [
+        "Clear visual hierarchy",
+        "A consistent style across every page",
+        "Respect for the user's attention"
+      ]
+    },
+    "how": {
+      "eyebrow": "How products are made",
+      "title": "From a blank page to a *live* product.",
+      "text": "Every project goes through six stages: from discovery and planning to design, development, testing and launch. That keeps the result under control at every step.",
+      "link": "Read about the process",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Listen",
+          "text": "I study the task, audience and context."
+        },
+        {
+          "number": "02",
+          "title": "Structure",
+          "text": "I map the structure and build a prototype."
+        },
+        {
+          "number": "03",
+          "title": "Create",
+          "text": "I design the interface and write the code."
+        },
+        {
+          "number": "04",
+          "title": "Launch",
+          "text": "I test, publish and stay in touch."
+        }
+      ]
+    },
+    "founder": {
+      "eyebrow": "Author",
+      "name": "KUKSI STUDIO",
+      "role": "Web developer & designer",
+      "title": "Direct communication. *Personal* responsibility.",
+      "text": "KUKSI STUDIO is me. You can reach me directly to discuss a task, give feedback on a design or clarify launch details.",
+      "telegram": "Message on Telegram"
+    }
+  },
+  "portfolio": {
+    "hero": {
+      "eyebrow": "Portfolio",
+      "title": "Selected work. *Real* products.",
+      "description": "This is the work of KUKSI STUDIO. Each case is a specific task, a considered structure and attention to detail.",
+      "note": "The portfolio features three projects. Screenshots of SHAFRAN, Gymnasium #10 and IRBIS are already published."
+    },
+    "labels": {
+      "education": "Education",
+      "hospitality": "Cafés & restaurants",
+      "viewCase": "View case study",
+      "preview": "Typographic preview",
+      "screenshotsSoon": "Screenshots coming soon",
+      "featured": "Featured case",
+      "project": "Project",
+      "cases": "Selected cases",
+      "leisure": "Entertainment & leisure"
+    },
+    "closing": {
+      "eyebrow": "Next project",
+      "title": "The next project could be *yours*.",
+      "text": "Tell me what you want to create. I will discuss the task and I will suggest a clear first step.",
+      "button": "Discuss a project"
+    }
+  },
+  "projects": {
+    "common": {
+      "overview": "Overview",
+      "goals": "Goals and tasks",
+      "features": "What was built",
+      "gallery": "Gallery",
+      "scope": "Scope",
+      "category": "Category",
+      "coverNote": "This cover is a temporary typographic preview. It is not a product screenshot and will be replaced when real images are added.",
+      "galleryNote": "Real screenshots of this project have not been added yet. The gallery slots are ready for them.",
+      "coverPreview": "Typographic cover preview",
+      "screenshotsPending": "Waiting for real screenshots",
+      "openImage": "Open image",
+      "imageAlt": "Project screenshot",
+      "prevImage": "Previous image",
+      "nextImage": "Next image",
+      "closeGallery": "Close gallery",
+      "imageCounter": "of"
+    },
+    "gymnasium-10": {
+      "title": "Gymnasium #10",
+      "category": "Education",
+      "subtitle": "An educational website and electronic journal for a gymnasium.",
+      "overviewTitle": "A school website that works *every day*.",
+      "overview": [
+        "Gymnasium #10 is an educational institution. I created a website that brings together public information about the school and an electronic journal for students and parents.",
+        "The project solves two different tasks: present the gymnasium to the outside world and provide a convenient daily tool for those who study and teach."
+      ],
+      "goalsTitle": "Goals and tasks",
+      "goalsIntro": "The project is built around clear access to school information and everyday learning data.",
+      "goals": [
+        {
+          "title": "Bring school information together",
+          "text": "Key details and useful materials should be easy for a visitor to find through clear navigation."
+        },
+        {
+          "title": "Put the journal and schedule online",
+          "text": "Students and parents get grades and the schedule in one interface."
+        },
+        {
+          "title": "Make the mobile version comfortable",
+          "text": "The mobile version is not an add-on: it is a full way to use the website and journal."
+        }
+      ],
+      "featuresTitle": "What was built",
+      "features": [
+        {
+          "title": "School website",
+          "text": "A public section with information about the gymnasium, news and pages for visitors."
+        },
+        {
+          "title": "Electronic journal",
+          "text": "A digital journal for everyday learning information."
+        },
+        {
+          "title": "Grades",
+          "text": "A section where students and parents can check grades."
+        },
+        {
+          "title": "Schedule",
+          "text": "Convenient access to the class timetable."
+        },
+        {
+          "title": "Information for students and parents",
+          "text": "Materials and sections addressed to the two key audiences."
+        },
+        {
+          "title": "Mobile version",
+          "text": "A responsive interface for smartphones and tablets."
+        }
+      ],
+      "galleryTitle": "Project gallery",
+      "galleryLead": "Real screenshots of the project: the gymnasium website on desktop and phone, the documents page, journal sign-in, the journal and the mobile app with grades, schedule and profile."
+    },
+    "shafran": {
+      "title": "SHAFRAN",
+      "category": "Cafés & restaurants",
+      "subtitle": "A premium website for a cafe serving Asian and Eastern cuisine.",
+      "overviewTitle": "A website that conveys the *atmosphere* of the place.",
+      "overview": [
+        "SHAFRAN is a cafe serving Asian and Eastern cuisine. Its website is designed as a premium showcase: it introduces the place, presents the menu and helps a guest get in touch quickly.",
+        "The visual rhythm and page structure are built around food and atmosphere. At the same time, the key actions — view the menu, find a branch and book a table — stay simple."
+      ],
+      "goalsTitle": "Goals and tasks",
+      "goalsIntro": "The website should present the cafe in a premium light while helping a guest make a decision.",
+      "goals": [
+        {
+          "title": "Convey the premium character of the brand",
+          "text": "Calm typography, expressive food photography and a considered rhythm of pages create the right impression."
+        },
+        {
+          "title": "Show the menu and the atmosphere",
+          "text": "A visitor sees not only dishes and prices, but also how SHAFRAN looks and feels."
+        },
+        {
+          "title": "Make booking easier",
+          "text": "WhatsApp booking connects the website with a communication channel the guest already uses."
+        },
+        {
+          "title": "Help find a branch",
+          "text": "Branch information and contacts are collected in accessible sections."
+        }
+      ],
+      "featuresTitle": "What was built",
+      "features": [
+        {
+          "title": "Home page",
+          "text": "A first impression of the cafe: atmosphere, key highlights and clear paths to the menu and booking."
+        },
+        {
+          "title": "Menu with prices",
+          "text": "A well-structured list of dishes with prices that is easy to browse on any device."
+        },
+        {
+          "title": "Dish gallery",
+          "text": "A selection of photos that reveals the cuisine and visual character of the place."
+        },
+        {
+          "title": "Branches",
+          "text": "A dedicated section with information about the cafe's branches."
+        },
+        {
+          "title": "Contacts",
+          "text": "Ways to get in touch and the details a guest needs."
+        },
+        {
+          "title": "WhatsApp booking",
+          "text": "A guest can go on to book a table via WhatsApp directly from the website."
+        },
+        {
+          "title": "Mobile version",
+          "text": "A responsive version for smartphones and tablets."
+        }
+      ],
+      "galleryTitle": "Project gallery",
+      "galleryLead": "Real screenshots of the SHAFRAN website: home, about, dishes, menu, reviews, branches and contacts — on desktop, tablet and phone."
+    },
+    "irbis": {
+      "title": "IRBIS",
+      "category": "Entertainment & leisure",
+      "subtitle": "A business-card website for an entertainment complex: an ice rink in winter and the Tropikana mini water park in summer.",
+      "overviewTitle": "One complex. *Two seasons* on one website.",
+      "overview": [
+        "IRBIS is an entertainment complex. In winter it runs an open-air ice rink; in summer it becomes the Tropikana mini water park. The website brings both directions together in one place.",
+        "The site helps visitors find prices, opening hours and services, view photos, read the complex news and contact the administration."
+      ],
+      "goalsTitle": "Goals and objectives",
+      "goalsIntro": "The website should bring visitors to the venue and take routine questions off the administrator.",
+      "goals": [
+        {
+          "title": "Show the rink and Tropikana in one place",
+          "text": "Winter and summer services, prices and opening hours live on one website, and the season switch helps visitors find the right direction quickly."
+        },
+        {
+          "title": "Give current prices and a schedule",
+          "text": "Visitors see entry prices, skate rental and passes, plus opening hours, without calling the administrator."
+        },
+        {
+          "title": "Show what the venue feels like",
+          "text": "A gallery of photos from the rink, signs and guests helps visitors decide to come."
+        },
+        {
+          "title": "Simplify party and group requests",
+          "text": "A request form and direct WhatsApp and Telegram contacts keep all enquiries in one place."
+        }
+      ],
+      "featuresTitle": "What was built",
+      "features": [
+        {
+          "title": "Home page",
+          "text": "The first screen with a Winter / Summer switch, key services and quick links to prices and contacts."
+        },
+        {
+          "title": "Prices and services",
+          "text": "Separate price lists for the winter rink and the summer venue: entry, rental, skating aids and passes."
+        },
+        {
+          "title": "Schedule",
+          "text": "Separate cards for the winter and summer seasons with opening hours and notes."
+        },
+        {
+          "title": "Gallery",
+          "text": "Photos of the venue with filters for seasons, grounds and events."
+        },
+        {
+          "title": "News",
+          "text": "Announcements about seasons, offers and events at the complex."
+        },
+        {
+          "title": "Contacts and map",
+          "text": "Address, phone numbers, WhatsApp, Instagram, opening hours and a route in 2GIS."
+        },
+        {
+          "title": "Request to the administration",
+          "text": "A contact form for questions, parties and group bookings."
+        },
+        {
+          "title": "Mobile version",
+          "text": "A responsive interface for smartphones: menu, prices, gallery and form."
+        }
+      ],
+      "galleryTitle": "Project gallery",
+      "galleryLead": "Real screenshots of the IRBIS website: the home page with the winter season, prices, schedule, gallery, contacts and the mobile version."
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Digital work *from idea to launch*.",
+      "description": "I build websites and interfaces, refresh existing products and help with digital tools. Choose a service or describe your task — I will suggest where to start.",
+      "note": "Eight service areas. One standard: clear structure, careful design and attentive development.",
+      "priceNote": "Prices are average market guides for Kazakhstan in 2026. The final cost depends on the task and scope."
+    },
+    "labels": {
+      "service": "Service",
+      "benefits": "Benefits",
+      "audience": "Who it is for",
+      "deliverables": "What is included",
+      "price": "Average price"
+    },
+    "items": {
+      "website-development": {
+        "name": "Website Development",
+        "price": "150 000 – 600 000 ₸",
+        "short": "Websites built around your business goal: from structure and design to development and launch.",
+        "description": "I develop websites from scratch: study the task, plan the structure, create the design and write the code. The result is a complete product where navigation, copy, visuals and technology work together.",
+        "benefits": [
+          "A structure designed for your audience",
+          "A responsive interface for every device",
+          "Clean code that is easy to extend"
+        ],
+        "audience": "Companies and organisations that need a new website or a complete online presence.",
+        "deliverables": [
+          "Structure and prototype",
+          "Design for every page",
+          "Development and launch"
+        ]
+      },
+      "landing-page-development": {
+        "name": "Landing Page Development",
+        "price": "100 000 – 250 000 ₸",
+        "short": "Single-page websites for a service, product, event or advertising campaign.",
+        "description": "I create a landing page with one clear scenario: capture attention, explain the value and lead to the target action. Every block serves the logic of the page, not a set of templates.",
+        "benefits": [
+          "A strong first screen and clear logic",
+          "Visible calls to action without pressure",
+          "Fast loading and a proper mobile version"
+        ],
+        "audience": "Those launching a product, service or campaign who want to lead visitors to a specific action.",
+        "deliverables": [
+          "Scenario and structure",
+          "Design and layout",
+          "Responsive adaptation and launch"
+        ]
+      },
+      "ui-ux-design": {
+        "name": "UI/UX Design",
+        "price": "150 000 – 400 000 ₸",
+        "short": "Interfaces where the user understands where to tap and what happens next.",
+        "description": "I design the user experience and visual language of a product: study flows, build prototypes and work through navigation, typography and element states. The result is an interface that makes sense without instructions.",
+        "benefits": [
+          "Logical user flows",
+          "One consistent visual system",
+          "Design files ready for development"
+        ],
+        "audience": "Businesses and teams building a website, service or app who want to start with a considered interface.",
+        "deliverables": [
+          "Research and structure",
+          "Prototype",
+          "UI design and components"
+        ]
+      },
+      "business-websites": {
+        "name": "Business Websites",
+        "price": "250 000 – 600 000 ₸",
+        "short": "Company websites that explain clearly who you are and what you offer.",
+        "description": "I create websites for companies and organisations: services, advantages, cases and contacts come together in a logical presentation. The website helps a visitor quickly understand what you do and take the next step.",
+        "benefits": [
+          "Clear presentation of services and values",
+          "A polished image from the first screen",
+          "Convenient ways to get in touch"
+        ],
+        "audience": "Companies, organisations and professionals who need a careful website to present their work.",
+        "deliverables": [
+          "Content structure",
+          "Company design",
+          "Development and contact integration"
+        ]
+      },
+      "website-redesign": {
+        "name": "Website Redesign",
+        "price": "300 000 – 800 000 ₸",
+        "short": "An update for an existing website: a modern look, clear structure and a comfortable mobile version.",
+        "description": "I review the current website and keep what already works. Then I update the structure, visual style, copy and responsiveness so the product looks modern and serves its purpose better.",
+        "benefits": [
+          "Analysis of current weak points",
+          "Careful handling of existing content",
+          "A refresh that keeps the brand recognisable"
+        ],
+        "audience": "Anyone whose website feels outdated, looks poor on a phone or confuses visitors.",
+        "deliverables": [
+          "Audit of the current website",
+          "New structure and design",
+          "Content migration and launch"
+        ]
+      },
+      "responsive-web-design": {
+        "name": "Responsive Web Design",
+        "price": "80 000 – 250 000 ₸",
+        "short": "Responsive layout and refinement for smartphones, tablets and large screens.",
+        "description": "I get the interface in order at every screen size: rebuild grids and check typography, images, menus, forms and modals. The website should stay comfortable, with no horizontal scrolling.",
+        "benefits": [
+          "Comfortable on Android and iPhone",
+          "Correct grids and spacing",
+          "Testing of forms, menus and images"
+        ],
+        "audience": "Projects where the mobile version is broken or less convenient than the desktop one.",
+        "deliverables": [
+          "Responsiveness audit",
+          "Style and component refinement",
+          "Testing at key screen sizes"
+        ]
+      },
+      "digital-solutions": {
+        "name": "Digital Solutions",
+        "price": "500 000 – 2 000 000 ₸",
+        "short": "Digital tools for everyday tasks: journals, dashboards, catalogues and more.",
+        "description": "I design and build small digital products that make work or communication with an audience easier. I start with the process, then choose the smallest technology foundation that is sufficient.",
+        "benefits": [
+          "A solution to a specific task, not extra features",
+          "Clear flows for users",
+          "A foundation that can grow"
+        ],
+        "audience": "Businesses and organisations that need an electronic journal, catalogue, client portal or another internal product.",
+        "deliverables": [
+          "Flow descriptions",
+          "Prototype and design",
+          "Development and launch"
+        ]
+      },
+      "website-maintenance": {
+        "name": "Website Maintenance",
+        "price": "from 30 000 ₸ per month",
+        "short": "Support and improvement after launch: updates, edits, checks and small enhancements.",
+        "description": "I keep your website working and up to date. I make edits, update content, check forms and display across devices, and help with small improvements.",
+        "benefits": [
+          "A clear list of work and priorities",
+          "Up-to-date content and working forms",
+          "Support without a full-time developer"
+        ],
+        "audience": "Website owners who need reliable technical support and ongoing improvement after launch.",
+        "deliverables": [
+          "Support plan",
+          "Edits and updates",
+          "Regular checks"
+        ]
+      }
+    },
+    "closing": {
+      "eyebrow": "Need a hint?",
+      "title": "Not sure which service *fits*?",
+      "text": "Describe the task in your own words. I will work out the right format and suggest the next step, with no strings attached.",
+      "button": "Ask a question",
+      "telegram": "Message on Telegram"
+    }
+  },
+  "process": {
+    "hero": {
+      "eyebrow": "Development process",
+      "title": "A calm process for *strong* ideas.",
+      "description": "A good result is rarely an accident. I split the work into six clear stages so you always know what is happening, why, and what comes next.",
+      "note": "The stages run in order, but I can go back: if testing reveals something important, I return to design or code and fix it before launch."
+    },
+    "outcomeLabel": "Stage outcome",
+    "stages": [
+      {
+        "title": "Discovery",
+        "short": "I get to the heart of the task, audience and goals.",
+        "description": "I start with a conversation about the business, the idea and expectations. I study the audience, competitors and existing materials to understand not only what needs to be built, but why.",
+        "deliverables": [
+          "Task and goals map",
+          "Audience understanding",
+          "Agreed scope"
+        ]
+      },
+      {
+        "title": "Planning",
+        "short": "I shape the structure, scope and plan.",
+        "description": "I turn agreements into a clear plan. I define pages and functions, map the structure and agree on stages, timelines and criteria for completion.",
+        "deliverables": [
+          "Website structure",
+          "Feature list",
+          "Stage and timeline plan"
+        ]
+      },
+      {
+        "title": "UI/UX Design",
+        "short": "I design the flows and the visual language.",
+        "description": "I work through user flows and the visual language. A prototype comes first, then the design with typography, grid, colour and element states.",
+        "deliverables": [
+          "Prototype of key pages",
+          "Visual concept",
+          "Design files for development"
+        ]
+      },
+      {
+        "title": "Development",
+        "short": "I turn designs into a working interface.",
+        "description": "I build the interface in code: components, responsive grids, animations and the necessary integrations. I show intermediate results regularly so feedback does not pile up at the end.",
+        "deliverables": [
+          "Responsive layout",
+          "Working features",
+          "Intermediate demos"
+        ]
+      },
+      {
+        "title": "Testing",
+        "short": "I check the website on different devices and in real scenarios.",
+        "description": "I test the website on smartphones, tablets and desktop: navigation, forms, images, speed, accessibility and edge cases. I fix what I find before publication.",
+        "deliverables": [
+          "Device testing",
+          "Form and link checks",
+          "Final fixes"
+        ]
+      },
+      {
+        "title": "Launch",
+        "short": "I publish the product and hand over the materials.",
+        "description": "I publish the website, connect the domain and analytics if needed, and hand over access and a short guide. After launch I stay in touch for edits and support.",
+        "deliverables": [
+          "Website publication",
+          "Access and handover guide",
+          "Further support plan"
+        ]
+      }
+    ],
+    "closing": {
+      "eyebrow": "Ready when you are",
+      "title": "It all starts with a *conversation*.",
+      "text": "Tell me about your task. The first step is to meet and see whether I am a good fit.",
+      "button": "Start a project"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Let's create something *worth showing*.",
+      "description": "Write directly or fill in a short request. I will discuss your task, timing and the next step.",
+      "founderLabel": "Author of the project",
+      "founderNote": "Reach the studio directly in the way that suits you."
+    },
+    "channelsTitle": "Direct contacts",
+    "channelsText": "Open a channel in one click or copy the contact to write later.",
+    "copyError": "Could not copy. Select the text and copy it manually.",
+    "form": {
+      "eyebrow": "Project request",
+      "title": "Tell me about *your project*.",
+      "description": "Fill in a short brief. The more specific your description, the more useful my first reply will be.",
+      "name": {
+        "label": "Your name",
+        "placeholder": "How should I address you?",
+        "error": "Please enter your name."
+      },
+      "company": {
+        "label": "Company name",
+        "placeholder": "Company or organisation",
+        "optional": "optional"
+      },
+      "contact": {
+        "label": "Preferred contact",
+        "placeholder": "Telegram, WhatsApp or email",
+        "error": "Please add a way to contact you."
+      },
+      "projectType": {
+        "label": "Project type",
+        "placeholder": "Select a project type",
+        "error": "Please choose a project type."
+      },
+      "budget": {
+        "label": "Approximate budget",
+        "placeholder": "Select an option",
+        "options": {
+          "not-sure": "Not defined yet",
+          "starter": "Small project",
+          "standard": "Medium project",
+          "premium": "Large or complex project",
+          "advice": "I need advice"
+        },
+        "error": "Please choose a budget option."
+      },
+      "message": {
+        "label": "About the project",
+        "placeholder": "What do you want to build? Who is it for? What matters most?",
+        "error": "Please describe the project in a few words."
+      },
+      "submit": "Send request",
+      "orTelegram": "Or message directly on Telegram:",
+      "sending": "Sending…",
+      "privacy": "By sending this form you agree to be contacted about your request using the details you provided.",
+      "honeypot": "Leave this field empty",
+      "otherType": "Other / not sure yet"
+    },
+    "status": {
+      "successTitle": "Request sent.",
+      "successText": "Thank you. We will review your message and reply using the contact details you provided.",
+      "errorTitle": "The request was not sent.",
+      "errorText": "The server did not accept the request. Try again or write directly on Telegram or email.",
+      "unavailableTitle": "Form delivery is not connected yet.",
+      "unavailableText": "The secure request endpoint is not configured, so this form cannot deliver your message. Your text is still in the fields. Send it directly on Telegram or email.",
+      "sendingTitle": "Sending your request…",
+      "sendingText": "This takes a few seconds."
+    },
+    "directTitle": "Prefer not to fill in a form?",
+    "directText": "Send a description of your task via your preferred messenger or email.",
+    "note": "The site does not simulate receiving requests: if delivery is not connected, you will see an honest message and direct contacts.",
+    "faqTitle": "Still have questions?",
+    "faqText": "A short collection of what matters before I start."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions worth asking *before I start*.",
+    "description": "If you did not find an answer, message us on Telegram and we will discuss your situation.",
+    "items": {
+      "start": {
+        "question": "How do I start a project?",
+        "answer": "Write on Telegram or email, or fill in the form on the contact page. Tell me what you need, who it is for and whether you have examples you like. We will ask clarifying questions and suggest the first step."
+      },
+      "timeline": {
+        "question": "How long does development take?",
+        "answer": "Timing depends on scope: a landing page, a multi-page website and a digital product need different amounts of time. After discussing the task you will receive a stage plan with indicative timelines. If the scope changes, I discuss in advance how it affects the plan."
+      },
+      "pricing": {
+        "question": "How much does a project cost?",
+        "answer": "The cost depends on the number of pages, the complexity of features and the amount of design. I do not name a price before understanding the task: first I clarify the scope, then send a clear proposal. You can indicate an approximate budget in the request form. Average market prices for Kazakhstan are shown on the Services page."
+      },
+      "payment": {
+        "question": "How does payment work?",
+        "answer": "I agree on the scope, cost and stages before I start. The work is usually split into parts: an advance before the start, then payment after a stage or the finished project is delivered. I agree on the exact scheme in advance."
+      },
+      "revisions": {
+        "question": "How many revisions are included?",
+        "answer": "I discuss changes at every stage: I show intermediate results so feedback does not pile up at the end. Within the agreed scope I fix inaccuracies and refine details. New tasks that change the scope are estimated separately before work starts."
+      },
+      "process": {
+        "question": "How does the work go?",
+        "answer": "A project goes through six stages: discovery, planning, UI/UX design, development, testing and launch. At each stage you see the result and can give feedback. Learn more on the Development Process page."
+      },
+      "mobile": {
+        "question": "Will the website be comfortable on a phone?",
+        "answer": "Yes, responsive design is part of the work. I design and test the interface on smartphones, tablets and desktop: menus, text, images, forms and buttons should stay comfortable on any screen."
+      },
+      "redesign": {
+        "question": "I already have a website. Can it be updated?",
+        "answer": "Yes. I audit the current website, keep what works well and preserve the content, then update the structure, design, responsiveness and technical foundation. I can also start with individual improvements."
+      },
+      "support": {
+        "question": "What happens after launch?",
+        "answer": "After publication I hand over access and a short guide. If needed, I can agree on support: content updates, edits, performance checks and small improvements."
+      },
+      "languages": {
+        "question": "What languages do you work in?",
+        "answer": "I communicate in Russian and Kazakh, and can prepare websites in Russian, Kazakh and English. This website's interface switches between all three languages."
+      }
+    }
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page took a *different* route.",
+    "description": "The page does not exist or has been moved. Go back home, view the portfolio or message me and I will help you find what you need.",
+    "home": "Back to home",
+    "portfolio": "View portfolio",
+    "telegram": "Message on Telegram"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Notes on websites and *digital products*.",
+    "description": "I write about what matters before you start: prices, website structure, common mistakes.",
+    "readMore": "Read article",
+    "back": "Back to blog",
+    "readingTime": "min read",
+    "published": "Published",
+    "cta": {
+      "eyebrow": "Start a project",
+      "title": "Still have questions? *Message me*.",
+      "text": "Tell me about the task — I will reply and suggest the next step.",
+      "button": "Start a project"
+    }
+  }
+}

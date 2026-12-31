@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kuksi-studio-49r8v1.freebuff.site/sitemap.xml

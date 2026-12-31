@@ -1,0 +1,107 @@
+.not-found {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - var(--header-h));
+  padding-block: clamp(2.5rem, 7vw, 5.5rem);
+  overflow: hidden;
+}
+
+.not-found__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.not-found__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(245, 243, 238, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 243, 238, 0.04) 1px, transparent 1px);
+  background-size: 78px 78px;
+  -webkit-mask-image: radial-gradient(85% 85% at 50% 45%, #000 10%, transparent 78%);
+  mask-image: radial-gradient(85% 85% at 50% 45%, #000 10%, transparent 78%);
+}
+
+.not-found__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(46rem, 110vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 180, 107, 0.18), transparent 64%);
+  filter: blur(24px);
+  transform: translate(-50%, -50%);
+}
+
+.not-found__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.not-found__code {
+  display: block;
+  margin-bottom: clamp(0.5rem, 1.5vw, 1rem);
+  margin-left: -0.04em;
+  color: transparent;
+  font-family: var(--font-display);
+  font-size: clamp(8.5rem, 27vw, 21rem);
+  font-weight: 600;
+  line-height: 0.72;
+  letter-spacing: -0.04em;
+  -webkit-text-stroke: 1px rgba(217, 180, 107, 0.55);
+  user-select: none;
+}
+
+.not-found__inner .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.not-found__title {
+  margin-bottom: 1.3rem;
+  font-size: clamp(2.6rem, 5.8vw, 5.2rem);
+  line-height: 0.99;
+}
+
+.not-found__text {
+  max-width: 56ch;
+  margin-bottom: 2rem;
+  color: var(--muted);
+  font-size: clamp(0.98rem, 1.25vw, 1.1rem);
+  line-height: 1.78;
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 560px) {
+  .not-found {
+    min-height: 0;
+  }
+
+  .not-found__inner {
+    align-items: flex-start;
+  }
+
+  .not-found__actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .not-found__actions .btn {
+    width: 100%;
+  }
+}

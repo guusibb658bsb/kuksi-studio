@@ -1,0 +1,120 @@
+.page-header {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(3.4rem, 7vw, 6.2rem) clamp(2.9rem, 5.6vw, 5rem);
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(70% 95% at 88% 10%, rgba(217, 180, 107, 0.1), transparent 58%),
+    linear-gradient(180deg, rgba(17, 21, 27, 0.72) 0%, rgba(11, 13, 16, 0) 100%);
+}
+
+.page-header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(245, 243, 238, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 243, 238, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 25%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 25%, #000 100%);
+}
+
+.page-header__inner {
+  position: relative;
+  z-index: 2;
+}
+
+.page-header__title {
+  max-width: 18ch;
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.85rem, 6.7vw, 6.4rem);
+  line-height: 0.97;
+}
+
+.page-header__desc {
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.25vw, 1.12rem);
+  line-height: 1.78;
+}
+
+.page-header__extra {
+  margin-top: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+/* Decorative orbit cluster */
+.page-header__decor {
+  position: absolute;
+  top: 50%;
+  right: clamp(-9rem, -4vw, -2rem);
+  z-index: 1;
+  width: clamp(20rem, 36vw, 34rem);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.page-header__orbit {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--gold-line);
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.page-header__orbit::before {
+  content: '';
+  position: absolute;
+  top: 13%;
+  left: 12%;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 6px rgba(217, 180, 107, 0.12);
+}
+
+.page-header__orbit--inner {
+  inset: 21%;
+  border-style: dashed;
+  border-color: rgba(245, 243, 238, 0.14);
+  opacity: 0.8;
+  animation: spinSlow 70s linear infinite;
+}
+
+.page-header__orbit--inner::before {
+  display: none;
+}
+
+.page-header__spark {
+  position: absolute;
+  inset: 38%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 180, 107, 0.24), transparent 68%);
+  filter: blur(16px);
+}
+
+@media (max-width: 860px) {
+  .page-header__decor {
+    top: 18%;
+    right: -11rem;
+    width: 22rem;
+    opacity: 0.55;
+  }
+
+  .page-header__title {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-header {
+    padding-top: 2.9rem;
+  }
+
+  .page-header__decor {
+    display: none;
+  }
+}

@@ -1,0 +1,47 @@
+.to-top {
+  position: fixed;
+  right: clamp(0.9rem, 3vw, 2rem);
+  bottom: calc(clamp(0.9rem, 3vw, 2rem) + env(safe-area-inset-bottom, 0px));
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.4);
+}
+
+.to-top__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+
+.to-top__core {
+  position: absolute;
+  inset: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--gold-light);
+  border: 1px solid var(--line-strong);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.3s var(--ease);
+}
+
+.to-top:hover .to-top__core {
+  background: var(--gold);
+  color: #111419;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .to-top {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+}

@@ -1,0 +1,130 @@
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  padding: clamp(1.35rem, 2.4vw, 1.9rem);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.04), transparent 45%),
+    var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: border-color 0.35s ease, transform 0.35s var(--ease), box-shadow 0.35s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--gold-line);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+  min-width: 0;
+}
+
+.contact-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 14px;
+  border: 1px solid var(--gold-line);
+  background: var(--gold-soft);
+  color: var(--gold-light);
+}
+
+.contact-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.contact-card__kind {
+  color: var(--muted-2);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.contact-card__value {
+  font-family: var(--font-sans);
+  font-size: clamp(0.98rem, 1.25vw, 1.1rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  overflow-wrap: anywhere;
+}
+
+.contact-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.contact-card__actions .btn {
+  flex: 1 1 auto;
+}
+
+.contact-card__copy {
+  padding-left: 0.6rem !important;
+}
+
+.contact-card__feedback {
+  min-height: 1.15rem;
+  margin-top: -0.85rem;
+  color: var(--gold-light);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.contact-card__feedback:empty {
+  display: none;
+}
+
+.contact-card--compact {
+  gap: 0.85rem;
+  padding: 1.05rem;
+  border-radius: 18px;
+  background: rgba(23, 27, 34, 0.7);
+  box-shadow: none;
+}
+
+.contact-card--compact:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.contact-card--compact .contact-card__head {
+  gap: 0.8rem;
+}
+
+.contact-card--compact .contact-card__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+}
+
+.contact-card--compact .contact-card__actions {
+  gap: 0.45rem;
+}
+
+.contact-card--compact .btn {
+  flex: 1 1 100%;
+  min-height: 2.6rem;
+}
+
+.contact-card--compact .contact-card__feedback {
+  margin-top: -0.35rem;
+}
+
+@media (max-width: 420px) {
+  .contact-card__actions .btn {
+    flex-basis: 100%;
+  }
+}

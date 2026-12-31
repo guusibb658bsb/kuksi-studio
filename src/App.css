@@ -1,0 +1,47 @@
+/* ---------- Route-level loading fallback ---------- */
+.route-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58vh;
+  padding: 3rem 1.5rem;
+}
+
+.route-loader__spinner {
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 2px solid rgba(245, 243, 238, 0.14);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spinSlow 0.85s linear infinite;
+}
+
+/* ---------- Route-level error fallback ---------- */
+.route-error {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: min(100% - (var(--gutter) * 2), 720px);
+  min-height: 58vh;
+  margin-inline: auto;
+  padding-block: 4rem;
+}
+
+.route-error .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.route-error h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1;
+}
+
+.route-error p:not(.eyebrow) {
+  max-width: 54ch;
+  margin-bottom: 1.6rem;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.75;
+}

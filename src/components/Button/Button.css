@@ -1,0 +1,197 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  min-height: 3.2rem;
+  padding: 0.55rem 0.7rem 0.55rem 1.45rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    transform 0.32s var(--ease),
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.32s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn__label {
+  display: inline-block;
+}
+
+.btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  transition: transform 0.32s var(--ease), background-color 0.3s ease;
+}
+
+.btn:hover .btn__icon {
+  transform: translateX(2px);
+}
+
+.btn__icon--start {
+  margin-left: -0.85rem;
+}
+
+.btn:hover .btn__icon--start {
+  transform: translateX(-2px);
+}
+
+/* Primary: warm gold pill */
+.btn--primary {
+  color: #111419;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 55%, #c9a258 100%);
+  box-shadow: 0 10px 28px rgba(217, 180, 107, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.btn--primary .btn__icon {
+  background: rgba(11, 13, 16, 0.12);
+  color: #111419;
+}
+
+.btn--primary:hover {
+  box-shadow: 0 16px 36px rgba(217, 180, 107, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Outline: thin border on dark */
+.btn--outline {
+  padding: 0.55rem 0.65rem 0.55rem 1.45rem;
+  color: var(--text);
+  background: rgba(245, 243, 238, 0.025);
+  border-color: var(--line-strong);
+}
+
+.btn--outline .btn__icon {
+  background: rgba(217, 180, 107, 0.1);
+  color: var(--gold-light);
+}
+
+.btn--outline:hover {
+  border-color: var(--gold-line);
+  background: rgba(217, 180, 107, 0.06);
+  color: var(--gold-light);
+}
+
+/* Ghost: text link with an arrow */
+.btn--ghost {
+  min-height: 2.6rem;
+  padding: 0.35rem 0.2rem;
+  color: var(--gold-light);
+  background: transparent;
+  border-color: transparent;
+  border-radius: 8px;
+}
+
+.btn--ghost .btn__icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  background: rgba(217, 180, 107, 0.1);
+}
+
+.btn--ghost:hover {
+  color: var(--text);
+  transform: none;
+}
+
+.btn--ghost:hover .btn__icon {
+  transform: translateX(3px);
+  background: rgba(217, 180, 107, 0.18);
+}
+
+/* Icon-only round button */
+.btn--icon-only {
+  padding: 0;
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.btn--icon-only .btn__icon {
+  width: auto;
+  height: auto;
+  background: transparent;
+}
+
+.btn--icon-only:hover .btn__icon {
+  transform: none;
+}
+
+/* Sizes */
+.btn--sm {
+  min-height: 2.65rem;
+  padding: 0.4rem 0.55rem 0.4rem 1.1rem;
+  font-size: 0.78rem;
+  gap: 0.55rem;
+}
+
+.btn--sm .btn__icon {
+  width: 1.7rem;
+  height: 1.7rem;
+}
+
+.btn--sm.btn--outline {
+  padding-right: 0.5rem;
+}
+
+.btn--sm.btn--icon-only {
+  padding: 0;
+  width: 2.65rem;
+  height: 2.65rem;
+}
+
+.btn--lg {
+  min-height: 3.6rem;
+  padding: 0.6rem 0.8rem 0.6rem 1.75rem;
+  font-size: 0.94rem;
+}
+
+.btn--lg .btn__icon {
+  width: 2.3rem;
+  height: 2.3rem;
+}
+
+.btn--full {
+  display: flex;
+  width: 100%;
+}
+
+@media (max-width: 380px) {
+  .btn {
+    font-size: 0.8rem;
+    padding-left: 1.15rem;
+    gap: 0.5rem;
+  }
+
+  .btn__icon {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+}
